@@ -1,0 +1,12 @@
+#!/bin/bash
+
+echo "Running secret scanner..."
+
+python scanner/scanner.py
+
+if [ $? -ne 0 ]; then
+  echo "❌ Commit blocked due to detected secrets"
+  exit 1
+fi
+
+exit 0
