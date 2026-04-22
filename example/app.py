@@ -9,6 +9,8 @@ def authenticate_user():
 
     username = input("Enter username: ")
     password = getpass.getpass("Enter password: ")
+    config_value = "x8Kf92LmPqZ12345_secret_value"
+    api_config = "ABCD1234XYZ9876SECRETKEY"
 
     if username == valid_username and password == valid_password:
         print("Authentication successful!")
